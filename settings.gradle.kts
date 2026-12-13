@@ -46,7 +46,7 @@ dependencyResolutionManagement {
     versionCatalogs {
         create("libs") {
             version("micronaut", "5.0.2")
-            version("velocity", "4.3.1")
+            version("velocity", "4.4.0")
             version("shadow", "9.6.1")
             version("sentry", "8.64.0")
             version("jetbrains.annotations", "26.1.0")
