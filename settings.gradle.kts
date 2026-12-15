@@ -48,7 +48,7 @@ dependencyResolutionManagement {
             version("micronaut", "5.1.0")
             version("velocity", "4.4.0")
             version("shadow", "9.6.1")
-            version("sentry", "8.65.1")
+            version("sentry", "8.66.0")
             version("jetbrains.annotations", "26.1.0")
             version("jackson", "2.22.4")
             version("jakarta-annotation", "3.0.0")
