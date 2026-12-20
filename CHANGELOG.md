@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.1](https://github.com/OneLiteFeatherNET/Quelea/compare/v0.5.0...v0.5.1) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.velocitypowered:velocity-api to v4.4.0 ([#55](https://github.com/OneLiteFeatherNET/Quelea/issues/55)) ([15b94a5](https://github.com/OneLiteFeatherNET/Quelea/commit/15b94a562d15aa9faccdcd17cbbb6494d475ba7a))
+* **deps:** update dependency com.velocitypowered:velocity-api to v4.4.1 ([#59](https://github.com/OneLiteFeatherNET/Quelea/issues/59)) ([aa2d7a7](https://github.com/OneLiteFeatherNET/Quelea/commit/aa2d7a72589a84255b0d6d0dd875d211f89eee60))
+* **deps:** update dependency io.sentry:sentry-bom to v8.63.0 ([#32](https://github.com/OneLiteFeatherNET/Quelea/issues/32)) ([c684e89](https://github.com/OneLiteFeatherNET/Quelea/commit/c684e89facb89d010680e09917851b469e03a3ac))
+* **deps:** update dependency io.sentry:sentry-bom to v8.64.0 ([#37](https://github.com/OneLiteFeatherNET/Quelea/issues/37)) ([614b1ab](https://github.com/OneLiteFeatherNET/Quelea/commit/614b1abdec1d42abf03802abc8e8e4c9270039bf))
+* **deps:** update dependency io.sentry:sentry-bom to v8.65.0 ([#42](https://github.com/OneLiteFeatherNET/Quelea/issues/42)) ([1d73580](https://github.com/OneLiteFeatherNET/Quelea/commit/1d73580b067d143b94d02cae40951d8670f84859))
+* **deps:** update dependency io.sentry:sentry-bom to v8.65.1 ([#58](https://github.com/OneLiteFeatherNET/Quelea/issues/58)) ([0243540](https://github.com/OneLiteFeatherNET/Quelea/commit/02435403d00e7d93ccdf45036c581d74ff3d93e8))
+
 ## [0.5.0](https://github.com/OneLiteFeatherNET/Quelea/compare/v0.4.0...v0.5.0) (2026-10-30)
 
 
